@@ -17,6 +17,8 @@ site_dir: _build/site
 
 theme:
   name: material
+  # overrides/main.html adds the Open Graph and Twitter card tags and the home page title.
+  custom_dir: overrides
   language: en
   icon:
     repo: fontawesome/brands/github
@@ -83,6 +85,10 @@ extra:
       link: https://github.com/milosCvetkovicDev
       name: milosCvetkovicDev on GitHub
   generator: false
+  # Read by overrides/main.html. The home page title is what search results and link
+  # previews show; og_image is relative to site_url (build.py stages the social card there).
+  home_title: "claude-code-monorepo: real Claude Code skills, hooks, agents"
+  og_image: assets/social-preview.png
 
 extra_css:
   - assets/extra.css
